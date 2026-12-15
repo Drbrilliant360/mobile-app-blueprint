@@ -1,0 +1,11 @@
+{
+  "name": "mobile-app-blueprint",
+  "owner": { "name": "Drbrilliant360" },
+  "plugins": [
+    {
+      "name": "mobile-app-blueprint",
+      "source": "./",
+      "description": "Blueprint for designing and building any mobile app: tokens, components, icons, screens, motion, with Flutter and React Native recipes."
+    }
+  ]
+}

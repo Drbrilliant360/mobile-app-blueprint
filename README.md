@@ -1,6 +1,6 @@
 # Mobile App Blueprint
 
-A Claude skill that acts as the single blueprint for every mobile app you build:
+A Claude skill that acts as a single blueprint for any mobile app, in any category:
 design tokens, every component with its attributes and states, the icon system,
 screen layouts, navigation, motion, UX writing and accessibility — with Flutter and
 React Native (Expo) recipes.
@@ -39,13 +39,33 @@ examples/pesa/                     sample output of make_theme.py
 
 ## Install
 
-**Claude Code, all projects** — copy the skill folder into your personal skills:
+**Claude Code, as a plugin (easiest, gets updates)**
 
-```bash
-cp -r skills/mobile-app-blueprint ~/.claude/skills/
+```
+/plugin marketplace add Drbrilliant360/mobile-app-blueprint
 ```
 
-**One project only** — copy it into that project:
+```
+/plugin install mobile-app-blueprint@mobile-app-blueprint
+```
+
+On Claude Code 2.1.275 or later this also works in one step:
+
+```
+/plugin install mobile-app-blueprint --marketplace Drbrilliant360/mobile-app-blueprint
+```
+
+**Claude Code, as a plain skill for all your projects**
+
+```bash
+git clone https://github.com/Drbrilliant360/mobile-app-blueprint.git
+```
+
+```bash
+mkdir -p ~/.claude/skills && cp -r mobile-app-blueprint/skills/mobile-app-blueprint ~/.claude/skills/
+```
+
+**One project only** (also works in cloud sessions, because it travels with the repo) — run from the app's root:
 
 ```bash
 mkdir -p .claude/skills && cp -r /path/to/mobile-app-blueprint/skills/mobile-app-blueprint .claude/skills/
@@ -70,7 +90,13 @@ kit in dark and light, with every text/background pair contrast-checked. Options
 
 Open `examples/pesa/preview.html` in a browser to see what a generated theme looks like.
 
+Call it by name with `/mobile-app-blueprint <what you want>` (as a plugin: `/mobile-app-blueprint:mobile-app-blueprint`).
+
 ## Per-app identity
 
 The structure is shared; each app decides five things (see SKILL.md → Identity):
 brand color, default theme, typeface, one signature motif, and voice.
+
+## License
+
+MIT — see `LICENSE`. The three studios' own designs and brand assets are theirs and are not included.

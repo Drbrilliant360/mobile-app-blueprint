@@ -1,6 +1,6 @@
 ---
 name: mobile-app-blueprint
-description: The house blueprint for designing and building every mobile app — design tokens, every component with its attributes and states, the icon system, screen layouts, navigation, motion, UX writing and accessibility, with Flutter and React Native (Expo) recipes. Distilled from the work of UXDA (financial UX), Ron Design Lab (mobile concepts) and Lué Studio (craft). Use this skill whenever the task touches a mobile app in any way — starting a new app, adding or restyling a screen, building a component (button, input, card, bottom sheet, tab bar, list row, chart...), choosing colors, fonts, spacing or icons, theming, dark mode, onboarding, dashboards, payment or transfer flows, reviewing or polishing mobile UI, or "make this look premium" — even if the user never names the blueprint. Applies to Flutter, React Native, Expo, SwiftUI, Jetpack Compose and mobile mockups in HTML or Figma.
+description: A complete blueprint for designing and building any mobile app, in any category (finance, commerce, health, delivery, social, education, productivity, IoT) — design tokens, every component with its attributes and states, the icon system, screen layouts, navigation, motion, UX writing and accessibility, with Flutter and React Native (Expo) recipes. Distilled from the work of UXDA (financial UX), Ron Design Lab (mobile concepts) and Lué Studio (craft). Use this skill whenever the task touches a mobile app in any way — starting a new app, adding or restyling a screen, building a component (button, input, card, bottom sheet, tab bar, list row, chart...), choosing colors, fonts, spacing or icons, theming, dark mode, onboarding, dashboards, payment or transfer flows, reviewing or polishing mobile UI, or "make this look premium" — even if the user never names the blueprint. Applies to Flutter, React Native, Expo, SwiftUI, Jetpack Compose and mobile mockups in HTML or Figma.
 ---
 
 # Mobile App Blueprint
@@ -146,6 +146,24 @@ This is UXDA's "digital brand identity" idea made small enough to do in ten minu
    screens — nowhere else.
 5. **Voice** — three adjectives (e.g. "calm, direct, encouraging") and one example
    each of a button label, an error and a success message.
+
+## Any kind of app
+
+The reference work leans on finance, but the blueprint is category-neutral. Every
+app has one key number or object, a few frequent actions and a feed of recent
+things — map them onto the same structure:
+
+| Blueprint part | Finance | Commerce / delivery | Health / fitness | Education | Social / content | IoT / device |
+|---|---|---|---|---|---|---|
+| Hero (BalanceHero) | Balance | Active order + ETA | Today's score / steps | Course progress | Featured post / story | Device status |
+| QuickActions | Send, Top up, Bills | Reorder, Track, Scan | Log, Start workout | Continue, Practice | Post, Go live | Power, Mode, Schedule |
+| Centre tab action | Transfer | Cart / Scan | Log / Record | Learn | Create | Control |
+| Insight card | Safe to spend | Savings, offers | Trend vs last week | Streak | Reach | Usage, battery |
+| Recent list | Transactions | Orders | Activities | Lessons | Notifications | Events |
+| Review + confirm | Pay | Checkout | Book session | Enrol | Publish | Apply settings |
+
+Rename components to fit the domain in copy, never in code (`BalanceHero` stays the
+hero component even when it shows steps or an order).
 
 ## Component quick map
 
