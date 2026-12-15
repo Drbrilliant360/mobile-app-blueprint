@@ -1,6 +1,9 @@
 {
   "name": "mobile-app-blueprint",
-  "owner": { "name": "Drbrilliant360" },
+  "description": "Blueprint skill for designing and building any mobile app.",
+  "owner": {
+    "name": "Drbrilliant360"
+  },
   "plugins": [
     {
       "name": "mobile-app-blueprint",
